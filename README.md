@@ -37,7 +37,7 @@ View the PCB Here!:
 | `J4` | BATT — JST B2P-VH (`JST_VH_B2P-VH_1x02_P3.96mm_Vertical`) | Connector | 1 | `C160315` | $0.056 | $0.06 | [LCSC](https://www.lcsc.com/product-detail/C160315.html) |
 | `J5` | RECEIVER — JST B2B-XH-A (`JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical`) | Connector | 1 | `C158012` | $0.0372 | $0.04 | [JLCPCB](https://jlcpcb.com/partdetail/B2B-XH-A(LF)(SN)/C158012) |
 | `J6` | USB_C_Receptacle_USB2.0_16P — GCT USB4105-GF-A-060 (`USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`) | USB-C Connector | 1 | `C3025063` | $1.4803 | $1.48 | [LCSC](https://www.lcsc.com/product-detail/C3025063.html) |
-| **PCB + SMT Assembly (incl. Extended Parts)** | Custom PCB Fabrication, SMT Assembly & Extended Part Fees ($3.07 per extended part) | PCB & Assembly | 1 | — | $21.10 | $21.10 | [JLCPCB](https://cart.jlcpcb.com/smt-order/?pcbFileNo=2b37bc0ce4a24f12931a14cced9621b4) |
-| **Parts Subtotal** | **Single assembled board (partial — excludes unpriced parts)** | — | — | — | — | **$26.58** | — |
+| **PCB + SMT Assembly (incl. Extended Parts)** | Custom PCB Fabrication, SMT Assembly & Extended Part Fees ($3.07 per extended part) | PCB & Assembly | 2 | — | $42.20 | $42.20 | [JLCPCB](https://cart.jlcpcb.com/smt-order/?pcbFileNo=2b37bc0ce4a24f12931a14cced9621b4) |
+| **Parts Subtotal** | **2 assembled board** | — | — | — | — | **$47.68** | — |
 
 Subtotals are calculated for one assembled board using the lowest-quantity unit prices retrieved (`1+` where listed, or the lowest available LCSC/JLCPCB tier shown in search results) and rounded to two decimal places.
