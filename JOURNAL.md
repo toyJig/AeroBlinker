@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 28h | 3 |
+| Week 1 | Tier 2 | 28h | 3 |
 
 ## Contents
 
@@ -45,7 +45,7 @@ Bunch of boring research and notes on the competition rules:
 I still need to assign footprints:
 ![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/4b7e276abd1eed5e9bda7825c5335e0f9178d5265228de2cec5253312752d1ea.png)
 ![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/25f8629addddddf858983f78aabd1dc5b1b0a9c59e9ce6af61750c48dcb5fec6.png)
-^Imported parts to the PCB designer but all the resisters are some random Texas Instrument 8 pin thing assigned automatically so for some reason 😭...
+^Imported parts to the PCB designer but all the resisters are some random Texas Instrument 8 pin thing assigned automatically so for some reason 😭... 
 
 Seeking approval from the team...
 ![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/379bc62ddf713532fb3036c1b029ce7b7401f8efedd1acd3bcafc0456371e1e3.png)
@@ -87,7 +87,7 @@ Exported as a .step file to OnShape so the Mechanical Structures team can get st
 
 **9.5h**
 
-So after some deliberation with my team, we decided to switch to a 1S battery for no good reason. Good thing I have this specific stm32 microcontroller since it can run well all the way down to 3V, the lowest a 1S LiPo can go so I don't need to worry about making extra space for a boost to 3v3 (or lets just say the battery life of this board will be longer from a fully charged battery). I decided to add a constant current driver for the LED while I'm at it, and I luckily was able to fit everything onto the PCB without any size changes so that the people that took over encasing this PCB don't need to make any changes either.
+So after some deliberation with my team, we decided to switch to a 1S battery for no good reason. Good thing I have this specific stm32 microcontroller since it can run well all the way down to 3V, the lowest a 1S LiPo can go so I don't need to worry about making extra space for a boost to 3v3 (or lets just say the battery life of this board will be longer from a fully charged battery). I decided to add a constant current driver for the LED while I'm at it, and I luckily was able to fit everything onto the PCB without any size changes so that the people that took over encasing this PCB don't need to make any changes either. 
 
 So instead of the buck converter, we have this constant current driver for the LEDs. Had to painstakingly calculate the resistors for this one based on the datasheet based on the voltage and current draw the LEDs had (2v2 and 700mA draw each) and in series becomes 6v6 and 700mA:
 
@@ -107,7 +107,7 @@ If you're observant you'd also notice that the footprint for the BOOT button als
 
 ![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/5ce17d20a38ab8bca63f8cad0fbc1f80af8b7854ec45186e58741d6f6a9da671.png)
 
-I deliberately decided to choose a shielded inductor since I didn't want to risk messing with the receiver signals on the plane.
+I deliberately decided to choose a shielded inductor since I didn't want to risk messing with the receiver signals on the plane. 
 
 Redid the BOM once again. 😠
 
