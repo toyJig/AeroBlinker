@@ -1,6 +1,6 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 STM32F042F6P6TR,1,LCSC,$1.78,$1.78,https://www.lcsc.com/product-detail/C2969989.html?s_z=s_p_STM32F042F6P6TR
 Passive Components,1,LCSC/JLCPCB,$0.70,$0.70,https://www.lcsc.com/product-detail/C2827654.html
-Custom PCB + SMT Assembly,2,JLCPCB,$21.10,$42.20,https://cart.jlcpcb.com/smt-order/?pcbFileNo=2b37bc0ce4a24f12931a14cced9621b4
+Custom PCB + 2x SMT Assembly,1,JLCPCB,$42.20,$42.20,https://cart.jlcpcb.com/smt-order/?pcbFileNo=2b37bc0ce4a24f12931a14cced9621b4
 MPQ3362GJ-AEC1-Z,1,DigiKey,$3.00,$3.00,https://www.digikey.com/en/products/detail/monolithic-power-systems-inc/mpq3362gj-aec1-z/14670475
 Estimated total shipping,1,,,$0.00,
