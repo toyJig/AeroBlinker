@@ -1,4 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 STM32F042F6P6TR,1,LCSC,$1.78,$1.78,https://www.lcsc.com/product-detail/C2969989.html?s_z=s_p_STM32F042F6P6TR
 Passive Components,1,LCSC/JLCPCB,$1.16,$1.16,https://www.lcsc.com/product-detail/C2827654.html
+Custom PCB + SMT Assembly,1,JLCPCB,$14.96,$14.96,https://cart.jlcpcb.com/smt-order/?pcbFileNo=2b37bc0ce4a24f12931a14cced9621b4
 Estimated total shipping,1,,,$0.00,
