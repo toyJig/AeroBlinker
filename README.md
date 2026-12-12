@@ -1,5 +1,5 @@
 # AeroBlinker
-Custom PCB w/ KiCAD that reads Receiver Signals to control light flash patterns - Aeronautics Team.
+Custom PCB w/ KiCAD that reads Receiver Signals to control strong lights and flash patterns. Includes a constant current regulator to ensure consistent brightness ~100 ft in the air towed from a RC plane flying through a relatively large course - Aeronautics Team.
 
 Read [JOURNAL.md](https://github.com/toyJig/AeroBlinker/blob/main/JOURNAL.md) for the logged process!
 JLCPCB BOM is located [here](https://github.com/toyJig/AeroBlinker/blob/main/jlcpcb/production_files/BOM-AeroBlinker.csv)!
